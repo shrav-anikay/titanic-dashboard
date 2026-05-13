@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titanic Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Titanic Data Dashboard</h1>
+    </header>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>Total Records</h2>
+            <p id="total"></p>
+        </div>
+
+        <div class="card">
+            <h2>Survival Rate</h2>
+            <p id="survival"></p>
+        </div>
+
+        <div class="card">
+            <h2>Average Age</h2>
+            <p id="age"></p>
+        </div>
+
+    </div>
+
+    <div class="chart-container">
+        <canvas id="classChart"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
